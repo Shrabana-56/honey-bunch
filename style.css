@@ -1,0 +1,81 @@
+/* Background */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(180deg, #e76d81, #ff5fa2);
+    height: 100vh;
+    overflow-x: hidden;
+}
+
+/* Center content */
+.container {
+    text-align: center;
+    padding-top: 70px;
+    color: white;
+}
+
+/* Heading */
+h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    font-family: cursive;
+}
+
+/* Message text */
+.message {
+    font-size: 1.3rem;
+    margin-bottom: 25px;
+}
+
+/* Images */
+.photos {
+    margin: 20px 0;
+}
+
+.photos img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    margin: 10px;
+    border-radius: 18px;
+    border: 4px solid white;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.35);
+}
+
+/* Button */
+button {
+    padding: 12px 26px;
+    border-radius: 25px;
+    border: none;
+    background: #c41265;
+    color: white;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #cc003f;
+    transform: scale(1.05);
+}
+
+/* Surprise text */
+#surprise {
+    margin-top: 20px;
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+/* Falling roses */
+.rose {
+    position: fixed;
+    top: -50px;
+    font-size: 24px;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh);
+    }
+}
